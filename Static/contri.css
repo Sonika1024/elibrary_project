@@ -1,0 +1,45 @@
+.btn {
+    background-color: #9629c8;
+    border: none;
+    font-family: 'Roboto', sans-serif;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+.btn:hover {
+    background-color: #ddae3a;
+    transform: scale(1.05);
+}
+
+.contri--section {
+    padding: 5% 7%;
+    font-weight: 600;
+    font-family: 'Playfair Display', serif;
+}
+
+.card {
+    width: 2;
+    background: rgba(236, 70, 70, 0.85);
+    padding: 1rem;
+    border-radius: 10px;
+    font-family: 'Roboto', sans-serif;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: url("https://picsum.photos/1920/1080?random=15") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Playfair Display', serif;
+}
+
+
+
+.image-section {
+    margin-top: 50px;
+}
+
+.image-section img {
+    max-width: 40%;
+    height: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
